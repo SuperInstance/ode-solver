@@ -1,0 +1,11 @@
+[package]
+name = "ode-solver"
+version = "0.1.0"
+edition = "2021"
+description = "Ordinary differential equation solvers: Euler, RK4, Adams-Bashforth, adaptive step size"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/SuperInstance/ode-solver"
+keywords = ["ode", "differential-equations", "numerical", "rk4", "euler"]
+categories = ["mathematics", "science"]
+
+[dependencies]
